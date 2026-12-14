@@ -34,7 +34,25 @@ The current development build targets 64-bit Windows. Testing on additional PCs 
 
 ## 🖼 Gallery
 
-Real application screenshots and a snowfall demonstration will be added before the beta launch.
+Real screenshots from Iris Snow v0.14.2 — Midnight Edition.
+
+### Home
+
+Live snowfall preview, three snow modes and quick access to presets.
+
+![Iris Snow Home](Screenshot%202026-12-14%20130007.png)
+
+### Customization
+
+Adjust snowfall, wind, crystal density and accumulation, then save your own preset.
+
+![Iris Snow Customization](Screenshot%202026-12-14%20130028.png)
+
+### Settings
+
+Choose your language, manage presets and configure Windows startup.
+
+![Iris Snow Settings](Screenshot%202026-12-14%20130038.png)
 
 ## 📝 Latest development milestone
 
